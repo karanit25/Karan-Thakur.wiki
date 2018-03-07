@@ -9,7 +9,7 @@ Best Buy API playground is having below listed endpoints. I have covered "/produ
 /version - Displays the current version of the application.   
 /healthcheck - Displays the information about the application's health.      
 
-Below are the scenarios -   
+**Below are the scenarios** -   
 
 **GET Method**   
 1.GET request for product query By Id and verify response payload with expected v/s actual attributes.   
@@ -92,24 +92,24 @@ I have used below listed libraries to automate the Rest webservices.
 
 https://github.com/karanit25/Karan-Thakur/tree/master/src/test/java/com/qa/test   
    
-DeleteCallProduct.java --> having 1 method to run DELETE request.it refers product id from config.properties file.       
-GetCallProductTest.java --> having 16 methods for GET request.   
-PostCallProductTest.java --> having 1 method for POST request.      
-PutCallProductTest.java --> having 1 method for PUT request. it refers product id from config.properties file.     
-ServerHealthCheckTest.java --> having 1 method for GET request to check Server Health.  
-ServerVersionInfoTest.java --> having 1 method for GET request to check Server Version.  
+**DeleteCallProduct.java** --> having 1 method to run DELETE request. it refers product id from config.properties file.       
+**GetCallProductTest.java** --> having 16 methods for GET request.   
+**PostCallProductTest.java** --> having 1 method for POST request.      
+**PutCallProductTest.java** --> having 1 method for PUT request. it refers product id from config.properties file.     
+**ServerHealthCheckTest.java** --> having 1 method for GET request to check Server Health.  
+**ServerVersionInfoTest.java** --> having 1 method for GET request to check Server Version.  
 
 **Base classes** -   
 
 https://github.com/karanit25/Karan-Thakur/tree/master/src/test/java/com/qa/base   
    
-FunctionalTest.java --> Having setup steps for GetCallProductTest.java  and ResponseSpecBuilder, ResponseSpecification amd ResponseBody initialization.    
-PropHandler.java --> PutCallProductTest.java & DeleteCallProduct.java are making use of this class to read config.Properties   
+**FunctionalTest.java** --> Having setup steps for GetCallProductTest.java  and ResponseSpecBuilder, ResponseSpecification amd ResponseBody initialization.    
+**PropHandler.java** --> PutCallProductTest.java & DeleteCallProduct.java are making use of this class to read config.Properties   
 
 **Configuration File**   
 https://github.com/karanit25/Karan-Thakur/blob/master/src/test/java/com/qa/config/config.properties   
 
-We need to update product id to be used by PUT & DELETE call. If this is not updated then DELETE call will fail in case product id is not available for deletion.   
+We need to **update product id** to be used by PUT & DELETE call. If this is not updated then DELETE call will fail in case product id is not available for deletion.   
 
 **POM.XML -**   
 Its available at root directory and having all needed dependencies and plugins to be used by suite.   
@@ -122,11 +122,11 @@ https://github.com/karanit25/Karan-Thakur/blob/master/testng.xml
 **Execution Steps -**    
 1.Import maven project into an IDE (IDE shall have maven and TestNG plugins installed - Eclipse IDE used).      
 2.Make sure maven download all the needed dependencies specified in POM.XML.    
-3.Update config.properties file with available product id for DELETE request.    
+3.**Update config.properties file with available product id for DELETE request**.    
 4.Individual Test class can be executed by **Run As--> TestNG Test**   
 5.Complete Test Suite can be executed by **testng.xml-->Run As-->TestNG Suite**    
 6.Complete Test Suite can be executed from **pom.xml-->Run As--->Maven test**     
-7.It can be simply triggered from command like as well. From root directory just fire     
+7.It can be simply triggered from command line as well. From root directory just fire     
  **mvn clean test -DsuiteXmlFile=testng.xml** 
 
 **Execution Report -** 
